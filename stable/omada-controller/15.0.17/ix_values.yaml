@@ -34,6 +34,10 @@ service:
         enabled: true
         port: 29814
         targetPort: 29814
+      omada-tcp5:
+        enabled: true
+        port: 29817
+        targetPort: 29817
   omada-udp:
     enabled: true
     ports:
