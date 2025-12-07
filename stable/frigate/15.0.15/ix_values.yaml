@@ -1,11 +1,11 @@
 image:
   repository: ghcr.io/blakeblackshear/frigate
   pullPolicy: IfNotPresent
-  tag: 0.16.3@sha256:cf4305d9f1c673d71c4d0fab30ca56ca05ac91168711a74ee7867a4691a7ad0
+  tag: 9034454@sha256:4e766497bf8482e00e102786e0656a0389f8c4b01d06911c773c4a84e0828808
 tensorrtImage:
   repository: ghcr.io/blakeblackshear/frigate
   pullPolicy: IfNotPresent
-  tag: 0.16.3-tensorrt@sha256:7940134770b1f050e7b4ad6cf716fda011e15fe53ea6cc7e5066b8f1df6335bd
+  tag: 9034454-tensorrt@sha256:b0255e74f653c9e2c06683fd07bf7b9f2ff6df582c38fca169e94617e6b8af56
 
 # When this is defined, the contents will be mounted
 # as configmap into the container at /config/config.yml.
